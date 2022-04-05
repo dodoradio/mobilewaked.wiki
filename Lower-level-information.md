@@ -21,4 +21,4 @@ The modem can wake up the phone on an incoming call or a text message.
 ### The WIFI module
 The WIFI controller can wake up the phone on an incoming network packet. 
 ### RTC
-The RTC is the dedicated hardware in charge of keeping time on your system, even when powered off. Most (if not all) RTC solutions made over the last 30 years also provide a programmable interrupt (or several) - you make use of this by setting the time you want an interrupt and it will wake up the device for you. Making use of these interrupts is the main goal of this project.
+The RTC is the dedicated hardware in charge of keeping time on your system, even when powered off. Most (if not all) RTC solutions made over the last 30 years also provide a programmable interrupt (or several). Using this interrupt, the [Linux RTC driver](https://www.kernel.org/doc/html/latest/admin-guide/rtc.html) provides the functionality of an 'alarm', where you can set the time you want an alarm and the code to call back to - the RTC will then send an interrupt when this time is reached, waking up the system if need be and calling back to the code you requested. 
