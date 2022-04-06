@@ -9,3 +9,8 @@ The main difference in software between a laptop and a smartphone is the behavio
 - those that need to be set off far less precisely but still need to be carried out frequently, the main target of which are instant messengers, emails and other forms of internet communication that need to be synchronised regularly. 
 
 Mobilewaked aims to provide a framework that can carry out the needs of all three categories of tasks.
+## Similar projects
+### [Stated](https://github.com/droidian/stated)
+- does not do RTC wakeup at the moment, only handles display state at the moment. 
+### [waked](https://gitlab.com/seath1/waked)
+- does not provide callbacks.
