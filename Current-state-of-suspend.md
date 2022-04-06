@@ -26,3 +26,7 @@ Essentially android has two states when the screen is off:
 3) the device sets an alarm for several minutes, wakes itself up, allows network applications to check for updates (messages, calls) and then sets another alarm and sleeps again. The period of sleep can last from 5 minutes to several hours. 
 
 Android's system will always turn the screen off and soon enter mode 2. According to the documentation, it will even keep track of the accelerometer activity to help decide whether it is in your pocket and a number of other factors, but after spending some time in mode 2 it will eventually enter mode 3. 
+## Push notifications
+However, there is also another trick android uses to save battery - [push notifications](https://unifiedpush.org/users/faq/#what-are-push-notifications). Your average android (with google play services) uses [Firebase](https://firebase.google.com/) for this, but [UnifiedPush](https://unifiedpush.org/) reproduces this behaviour but lets you run it on your own server. Essentially, these are servers that collect all the 'updates' from all the services you subscribe to (whatsapp, telegram, signal, facebook) and cache them. Instead of pinging, say, 15 different servers, your phone now pings only one server.
+
+However, Firebase and UnifiedPush are a battery life _hack_ (Firebase is also a centralised google service, but UnifiedPush does not suffer from that issue). Your phone is essentially tethered to these servers for it's IM functionality. 
