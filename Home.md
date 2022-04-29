@@ -1,6 +1,5 @@
-Mobilewaked aims to provide a daemon that handles various suspend functions on mobile devices running Linux. 
-The project generally 
-Mobilewaked will be written from the ground up to provide a balance of minimalism and functionality. 
+Mobilewaked aims to provide a daemon that handles various suspend functions on mobile devices running Linux. There is currently zero code, but a lot of work has been done on documentation to make working on the project easier.
+
 ## Justification
 While hardware support for power management on Linux systems is generally excellent, good implementations of these features are limited. Obvious functions like screen blanking and battery level-dependent CPU throttling are commonly implemented across many desktop environments and dedicated daemons, but the more nuanced control required for mobile devices is limited, if not completely absent on most mobile Linux systems.
 The main difference in software between a laptop and a smartphone is the behaviour of suspend - while laptops generally completely shut off once the lid is closed, smartphones continue to carry out various tasks in the background. These tasks can also be broken into three groups:
