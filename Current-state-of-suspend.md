@@ -15,7 +15,7 @@ AsteroidOS uses the same stack as SailfishOS, but with patches to introduce an i
 Phosh is the other of the two popular mobile Linux UIs. Phosh sidesteps the issue of not having periodic wake by not suspending the CPU at all - instead, the display is turned off and the CPU is slowed down to a crawl. This is similar to the first stage of suspend in android. This means that internet-based communication services can still function, but power draw is significantly greater than in a proper suspend system.
 
 ## Everything else
-Most other systems _can_ make use of RTC wakeups for simple functions (nothing is stopping you from talking directly to the [RTC in sysfs](https://linux.die.net/man/4/rtc)) but RTC is not integrated into the system in any real capacity. 
+Most other systems _can_ make use of RTC wakeups for simple functions (nothing is stopping you from talking directly to the [RTC in sysfs](https://linux.die.net/man/4/rtc) but RTC is not integrated into the system in any real capacity. 
 
 # Android
 Obviously, android is not linux. However, it is open source, and the power management system has proven itself to be somewhat robust and thus serves a good example of what we want to do and what we might _not_ want to do. 
