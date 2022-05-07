@@ -1,7 +1,7 @@
 ## What is suspend?
 Suspend refers to various lower power modes that can be entered by a system. 
 
-ACPI defines a number of suspend states [states](https://en.wikipedia.org/wiki/Advanced_Configuration_and_Power_Interface#Power_states). Generally, the idea is to switch of various peripherals, and then either put the CPU into a low power mode, offline all but one CPU core or shut down the CPU completely (in which case everything is put into RAM, which remains powered).
+ACPI defines a number of suspend states [states](https://en.wikipedia.org/wiki/Advanced_Configuration_and_Power_Interface#Power_states). Generally, the idea is to [switch off various peripherals](https://docs.kernel.org/driver-api/pm/devices.html), and then either put the CPU into a low power mode, offline all but one CPU core or shut down the CPU completely (in which case everything is put into RAM, which remains powered).
 
 On ARM CPUs, [several](https://www.kernel.org/doc/Documentation/devicetree/bindings/arm/idle-states.txt) similar suspend states are supported. Full suspend to RAM is rare, so the suspend process for your average smartphone SOC looks like this:
 - Power hungry peripherals powered off
